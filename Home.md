@@ -8,7 +8,7 @@ The whole project includes this repo and the Generator. It aims to create a phot
 
 This is the main screen of this app. Currently it only contains an action bar with a camera button.
 
-<img src="image/MainActivity.png" height="400"/>
+<img src="wiki/image/MainActivity.png" height="400"/>
 
 ## ChooseDialogFragment
 
@@ -17,7 +17,7 @@ After touching the camera button, this dialog will popup. It contains three opti
 * Choose from library (ChooseFromLibraryActivity)
 * Select from map (MapActivity)
 
-<img src="image/ChooseDialogFragment.png" height="400"/>
+<img src="wiki/image/ChooseDialogFragment.png" height="400"/>
 
 ## CaptureActivity
 
@@ -31,7 +31,7 @@ This activity calls the Gallery provided by Android. Once getting the Uri of sel
 
 It uses the Google Map API v2 to show a map. It will get information of all photos from the system database. The thumbnails are shown in the map at the location of each photo. When users touch a photo, it goes to the PreviewActivity.
 
-<img src="image/MapActivity.png" height="400"/>
+<img src="wiki/image/MapActivity.png" height="400"/>
 
 ## PreviewActivity
 
@@ -45,10 +45,10 @@ It calls the photo editor inside the Gallery app of Android.
 
 This is the screen for uploading a photo. Where users can write a description for the photo, turn on the geographical location and modify it. Also this page supports Android Beam (NFC), where users can tap two devices to beam the selected photo from one to another. The receiver is not required to have the phimpme app installed.
 
-<img src="image/UploadActivity.png" height="400"/>
+<img src="wiki/image/UploadActivity.png" height="400"/>
 
 ## GPSManagerActivity
 
 This is the activity used to change the geographical location inside a photo. It shows a map with the location of the photo in the center, marked with "×". Users can move the map to change the location info of the photo.
 
-<img src="image/GPSManagerActivity.png" height="400"/>
+<img src="wiki/image/GPSManagerActivity.png" height="400"/>
