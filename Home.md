@@ -79,3 +79,15 @@ Our app includes the function of [the android app of Drupoid](https://github.com
 The related library and src package for uploading is list below:
 * [httpmime-4.1.1.jar](../tree/master/Phimpme/Phimpme/libs/httpmime-4.1.1.jar)
 * [com.drupal](../tree/master/Phimpme/Phimpme/src/main/java/com/drupal)
+
+## Build in Command Line
+
+Here is the official guide: [Building Your Project with Gradle from the Command Line](http://developer.android.com/sdk/installing/studio-build.html#buildCmd)
+
+To build in command line, we need a text file named `local.properties` in the same dictionary with `gradlew`. It contains the local SDK path. This file is not included in version control, but will be generated once you open this project in Android Studio. We can also manually create one with the following content:
+
+`sdk.dir=/path/to/the/local/SDK/folder/`
+
+After doing so, we can run `gradlew` to build the project. We may need to give it the permission of executing with `sudo chmod a+x ./gradlew`. Then, run `./gradlew`, and the Gradle build system will be installed automatically.
+
+When you see "BUILD SUCCESSFUL", you can find the APK in the folder of `build`.
