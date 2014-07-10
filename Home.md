@@ -1,6 +1,6 @@
-# Wiki - Phimpme Android app
+# Wiki - Phimp.me Android app
 
-Phimpme Android app is a photo-sharing app.
+Phimp.me Android app is a photo-sharing app.
 
 The whole project includes this repo and the Generator. It aims to create a photo sharing app and a generator that can customize it.
 
@@ -35,11 +35,7 @@ It uses the Google Map API v2 to show a map. It will get information of all phot
 
 ## PreviewActivity
 
-Simply show the photo selected. On its action bar there is a edit buttion and a forward button. Edit buttion calls the PhotoManipulationActivity, while the forward button goes to the UploadActivity.
-
-## PhotoManipulationActivity
-
-It calls the photo editor inside the Gallery app of Android.
+Simply show the photo selected. On its action bar there is a edit button and a forward button. Edit button calls the photo editor inside the Gallery app of Android, while the forward button goes to the UploadActivity.
 
 ## UploadActivity
 
