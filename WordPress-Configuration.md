@@ -17,8 +17,18 @@ The `www-data` should be the user running the website, it could be `www` or othe
 
 When you generate the app, please provide the URL of your WordPress website. It should be the folder where `index.php` and `xmlrpc.php` stays.
 
+### Upload images
+
 Our app uses XMLRPC to upload images, so no plugins are required to install on the WordPress site. However, users of the app need an account of your website to upload images. Make sure those accounts have appropriate permissions.
+
+### Timeline
 
 To enable timelines, you need to install a plugin in WordPress. Take "Timeline Pro" as an example, to install the plugin, first log in to the back-stage of WordPress (the `wp-admin` folder), then go to Plugins -> Add New, search for "Timeline Pro" and click "Install Now". After that you will see "Timeline Pro" on the left menu of the webpage. Click "Add New Timeline Pro" and change the settings to meet your requirement. At the bottom of the page there is a "Short Codes" like `[timeline_pro  id="244" ]` Insert it to the posts or pages where you want to see the timeline.
 
 > TODO: Screenshots
+
+### Image Map
+
+If users of Phimp.me Android app turn on the geographic location when uploading images, the GPS data (latitude and longitude) will be included in the EXIF data of images.
+
+There are many plugins of WordPress which can show a map of images through the GPS data inside the EXIF of images. You can use keywords "exif map" or "image map" to search for those plugins.
