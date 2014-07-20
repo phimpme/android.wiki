@@ -5,10 +5,11 @@ Here's the quick version of the instructions. For more details, please visit [De
 
 1. Download and unzip the WordPress package from http://wordpress.org/.
 2. Create a database for WordPress on your web server, as well as a MySQL user who has all privileges for accessing and modifying it.
-3. Upload the WordPress files to the desired location on your web server:
-4. Run the WordPress installation script by accessing the URL in a web browser. This should be the URL where you uploaded the WordPress files. Follow the installation steps to configure your website.
+3. Upload the WordPress files to the desired location on your web server.
+4. Change permissions (see next section).
+5. Run the WordPress installation script by accessing the URL in a web browser. This should be the URL where you uploaded the WordPress files. Follow the installation steps to configure your website.
 
-## Change permissions
+## Change Permissions
 
 `cd` to the wordpress folder, then run `sudo chown -R www-data ./` and `sudo chmod -R 755 ./`
 The `www-data` should be the user running the website, it could be `www` or others on your server.
@@ -17,7 +18,7 @@ The `www-data` should be the user running the website, it could be `www` or othe
 
 When you generate the app, please provide the URL of your WordPress website. It should be the folder where `index.php` and `xmlrpc.php` stays.
 
-### Upload images
+### Upload Images
 
 Our app uses XMLRPC to upload images, so no plugins are required to install on the WordPress site. However, users of the app need an account of your website to upload images. Make sure those accounts have appropriate permissions.
 

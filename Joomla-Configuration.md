@@ -1,8 +1,19 @@
 # Joomla Configuration
 ## Install Joomla
 
+[The official installstion guide](http://docs.joomla.org/Portal:Beginners#Installing_Joomla.21) provides several different way to install Joomla.
 
-## Change permissions
+If you want to use the conventional method of installation, you need to copy the Joomla! zip file to your hosting account, unzip, create a database, and then run the installation. Complete instructions can be found at [Installing Joomla](http://docs.joomla.org/Installing_Joomla). Further information can be found at [Joomla! Installation Resources](http://docs.joomla.org/Joomla_Installation).
+
+Here is a quick guide:
+
+1. Download and unzip the Joomla package from http://www.joomla.org/.
+2. Create a database for Joomla on your web server, as well as a MySQL user who has all privileges for accessing and modifying it.
+3. Upload the Joomla files to the desired location on your web server.
+4. Change permissions (see next section).
+5. Run the Joomla installation script by accessing the URL in a web browser. This should be the URL where you uploaded the Joomla files. Follow the installation steps to configure your website.
+
+## Change Permissions
 
 `cd` to the joomla folder, then run `sudo chown -R www-data ./` and `sudo chmod -R 755 ./`
 The `www-data` should be the user running the website, it could be `www` or others on your server.
@@ -11,7 +22,7 @@ The `www-data` should be the user running the website, it could be `www` or othe
 
 When you generate the app, please provide the URL of your Joomla website. It should be the folder where `index.php` stays.
 
-### Upload images
+### Upload Images
 
 The app will upload all images to the folder specified during generation. You can see those images in the Media Manager of Joomla.
 
