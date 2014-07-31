@@ -10,14 +10,15 @@ Here is a quick guide:
 2. [Download and extract Drupal](/documentation/install/download)
 3. [Create the database](/documentation/install/create-database)
 4. [Create the settings.php file](/documentation/install/settings-file)
-5. [Run the installation script](/documentation/install/run-script) Please be patient during this step, or errors may occur.
+5. [Run the installation script](/documentation/install/run-script)  
+Please be patient during this step, otherwise errors may occur.
 6. [Set up cron](/cron)
 7. [Configure clean URLs](/getting-started/clean-urls)
 8. [After Installation](/documentation/install/after)
 
 If you meet *blank pages* or *white screen of death* during installation, open update.php in a text editor and uncomment the following line:  
 `ini_set('display_errors', FALSE);`  
-If the problem occurs somewhere else, please refer to this documentation [Blank pages or "white screen of death" (WSOD)](https://www.drupal.org/node/158043)
+If the problem occurs somewhere else, please refer to this documentation [Blank pages or "white screen of death" (WSOD)](https://www.drupal.org/node/158043).
 
 ## Change Permissions
 
