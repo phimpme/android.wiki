@@ -1,4 +1,7 @@
 # Joomla Configuration
+
+<img width="300px" src="http://www.tradewinddesigns.ca/images/stories/Joomla%20Logo%20Horz%20Color%20Slogan.png" />
+
 ## Install Joomla
 
 [The official installstion guide](http://docs.joomla.org/Portal:Beginners#Installing_Joomla.21) provides several different way to install Joomla.
@@ -26,16 +29,20 @@ When you generate the app, please provide the URL of your Joomla website. It sho
 
 The app will upload all images to the folder specified during generation. You can see those images in the Media Manager of Joomla.
 
+![Joomla Media Manager](image/Joomla-upload.png)
+
 You need to install the "Joooid" plugin into the Joomla website. While using the app to upload images, an account of your Joomla site is required. Make sure those accounts have appropriate permissions.
 
 ### Timeline
 
 Timelines are provided by Joomla plugins, you can search for them in the back-stage management of Joomla.
-1. Log in to the back-stage management (the `administrator` folder)
-2. Enter menu "Extensions" -> "Extension Manager", then you will see the "Install from Web" tab
-3. Use keywords like "timeline" to search for plugins
 
-> TODO: To be continued
+1. Log in to the back-stage management (the `administrator` folder)
+2. Enter menu "Extensions" -> "Extension Manager", then you will see the "Install from Web" tab  
+![Joomla extensions](image/Joomla-extensions.png)
+3. Use keywords like "timeline" to search for plugins  
+You can choose a plugin that best meets your requirement.
+![Joomla timeline](image/Joomla-timeline.png)
 
 ### Image Map
 

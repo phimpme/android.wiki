@@ -1,5 +1,7 @@
 # Drupal Configuration
 
+<img width="256px" src="https://www.drupal.org/files/drupal_logo-blue.png" />
+
 ## Install Drupal
 
 First of all, here is [The official installstion guide of Drupal](https://www.drupal.org/documentation/install) which provides a clear and detailed instruction to set up Drupal.
@@ -39,7 +41,26 @@ Drupapp is part of [the GitHub repository of Drupoid](https://github.com/swentel
 
 ### Timeline
 
-> TODO: To be continued
+A number of timeline plugins are available for Drupal. One choice is [A Simple Timeline](https://www.drupal.org/project/simple_timeline). It's an open-source module licensed under GPLv2.
+
+<table>
+  <tr>
+    <td><img src="https://www.drupal.org/files/styles/grid-3/public/project-images/text%20timeline.png?itok=rJ98H3J0" /></td>
+    <td><img src="https://www.drupal.org/files/styles/grid-3/public/project-images/picture%20timeline.png?itok=rEReOQCK" /></td>
+  </tr>
+</table>
+
+#### Usage
+
+1. Download and enable this module.
+2. Create / Edit a view.
+3. In the 'Format' section, set the 'Format' as 'Simple Timeline'.
+4. Also in the 'Format' section, set the 'Show' as 'Simple Timeline Item'.
+5. Configure the fields that should be shown in the title and body.
+6. Configure any other parameters you may need and save the view.
+7. You can also use Node-view or the Panel-fields as row plugins with the simple timeline Plugin.
+
+More details are available at [A Simple Timeline | Drupal.org](https://www.drupal.org/project/simple_timeline).
 
 ### Image Map
 

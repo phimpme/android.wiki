@@ -1,4 +1,7 @@
 # WordPress Configuration
+
+<img width="300px" src="https://s.w.org/about/images/logos/wordpress-logo-hoz-rgb.png" />
+
 ## Install WordPress
 
 Here's the quick version of the instructions. For more details, please visit [Detailed Instructions](http://codex.wordpress.org/Installing_WordPress#Detailed_Instructions)
