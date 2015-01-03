@@ -39,6 +39,10 @@ You need to install the **Drupapp** plugin into the Drupal website. While using 
 
 Drupapp is part of [the GitHub repository of Drupoid](https://github.com/swentel/Drupoid). You can see the Drupapp plugin at https://github.com/swentel/Drupoid/tree/master/drupal/drupapp.
 
+Please follow [the instructions of Drupoid](https://github.com/swentel/Drupoid/blob/master/README.md#drupal-installation) to install the plugin.
+
+> Enable the module, give yourself the 'administer drupapp' permission and go to admin/config/media/drupapp where you need to configure settings like image field etc.
+
 ### Timeline
 
 A number of timeline plugins are available for Drupal. One choice is [A Simple Timeline](https://www.drupal.org/project/simple_timeline). It's an open-source module licensed under GPLv2.
